@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WHEATHER APP</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+</head>
+<body>
+    <div class="wheather-app"></div>
+<header class="navbar">
+    <div class="logo">
+        <i class="fa-solid fa-cloud"></i>
+        <h1>SKYCAST</h1>
+    </div>
+
+    <form class="search-box" id="search-form">
+<input type="text" id="city-input"  placeholder="search-city">
+<button type="submit" id="search-btn"> search</button>
+
+
+    </form>
+    </header>
+
+    <main>
+        <section class="current-wheather" id="current-wheather">
+            <div class="location">
+                <h2 id="city-name">Bhopal,India</h2>
+                <p id="current-date"> 28 november,tuesday</p>
+            
+
+
+            </div>
+
+            <div class="temperature">
+                <h1 id="temperature">28°C</h1>
+                <p id="wheather-condition">partly-cloud</p>
+                <p id="feels-like">feels like 30°C</p>
+
+
+
+            </div>
+            
+            <div class="weather-icon">
+                    <span id="weather-icon">☁️</span>
+                </div>
+
+
+
+
+
+        </section>
+
+        <section class="wheather-details">
+            <div class="wheather-card">
+                <h3 id="humidity"> humidity</h3>
+                <p id="percent">65%</p>
+
+            </div>
+
+                <div class="weather-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">12 km/h</p>
+                </div>
+
+                <div class="weather-card">
+                    <h3>UV Index</h3>
+                    <p id="uv-index">4</p>
+                </div>
+
+                <div class="weather-card">
+                    <h3>Visibility</h3>
+                    <p id="visibility">10 km</p>
+                </div>
+
+
+
+
+
+
+
+
+
+        </section>
+
+        <section class="hourly-forecast">
+
+                <h2>Hourly Forecast</h2>
+
+                <div class="hourly-container" id="hourly-container">
+
+                    <div class="hour-card">
+                        <p>4 PM</p>
+                        <span>☀️</span>
+                        <p>28°C</p>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>5 PM</p>
+                        <span>🌤️</span>
+                        <p>27°C</p>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>6 PM</p>
+                        <span>☁️</span>
+                        <p>26°C</p>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>7 PM</p>
+                        <span>🌙</span>
+                        <p>24°C</p>
+                    </div>
+
+                    <div class="hour-card">
+                        <p>8 PM</p>
+                        <span>🌙</span>
+                        <p>23°C</p>
+                    </div>
+
+                </div>
+</section>
+
+ <section class="daily-forecast">
+
+                <h2>5-Day Forecast</h2>
+
+                <div class="daily-container" id="daily-container">
+
+                    <div class="day-card">
+                        <p>Sunday</p>
+                        <span>☀️</span>
+                        <p>29°C / 19°C</p>
+                    </div>
+
+                    <div class="day-card">
+                        <p>Monday</p>
+                        <span>🌧️</span>
+                        <p>26°C / 18°C</p>
+                    </div>
+
+                    <div class="day-card">
+                        <p>Tuesday</p>
+                        <span>☁️</span>
+                        <p>28°C / 20°C</p>
+                    </div>
+
+                    <div class="day-card">
+                        <p>Wednesday</p>
+                        <span>🌤️</span>
+                        <p>30°C / 21°C</p>
+                    </div>
+
+                    <div class="day-card">
+                        <p>Thursday</p>
+                        <span>⛈️</span>
+                        <p>25°C / 17°C</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+
+
+
+    </main>
+
+
+<footer class="footer">
+            <p>SkyCast · Weather at a glance</p>
+        </footer>
+
+    </div>
+
+
+
+
+
+
+
+
+    <script src="index.js"></script>
+</body>
+</html>
